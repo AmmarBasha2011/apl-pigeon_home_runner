@@ -1,20 +1,20 @@
 {
-  "name": "pigeon_home_runner",
-  "package": "pigeon-home-runner",
-  "version": "1.0.0",
-  "title": "مكتبة pigeon_home_runner — مكتبة runner للغة APL للغة APL",
-  "description": "مكتبة runner للغة APL. كلمات عربية للغة APL تلف حزمة runner.",
-  "entry": "pigeon_home_runner_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pigeon-home-runner"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pigeon_home_runner"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pigeon_home_runner"
+ "name": "pigeon_home_runner",
+ "package": "pigeon-home-runner",
+ "version": "1.0.0",
+ "title": "مكتبة pigeon_home_runner للغة APL",
+ "description": "مكتبة runner للغة APL. كلمات عربية للغة APL تلف حزمة runner.",
+ "entry": "pigeon_home_runner_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pigeon-home-runner"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pigeon_home_runner"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pigeon_home_runner"
 }
